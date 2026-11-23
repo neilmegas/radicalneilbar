@@ -1,0 +1,1 @@
+Users can specify one of the following actions to take: do nothing, sleep, hibernate, shut down, or turn off the display. This tutorial will show you how to change the default action to take when users press the PC case hardware power button in Windows 10.
