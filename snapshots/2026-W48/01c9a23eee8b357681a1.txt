@@ -1,0 +1,1 @@
+LLM ATT&CK Navigator Companion to Mapping AI-Enabled Cyber Threats: 13,873 technique observations from 832 banned accounts (March 2025 - March 2026), mapped to MITRE ATT&CK v18 and scored on the AI Risk Enablement Score (ARiES). Cells are colored by the selected metric; bold borders mark techniques observed in this dataset.

@@ -1,0 +1,1 @@
+Your Care Link session has been closed. ASP session timed out. Start a new Care Link session
