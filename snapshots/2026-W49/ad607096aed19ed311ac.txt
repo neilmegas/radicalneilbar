@@ -1,0 +1,1 @@
+For example, the Catalan (ca-ES) language interface pack can be installed only if one of the following languages is already installed: English US (en-US), Great Britain (en-GB), Spanish (es-ES), or French (fr-FR). For a list of the LIPs and their parent languages, see Available Language Packs for Windows.

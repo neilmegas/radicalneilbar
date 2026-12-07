@@ -1,0 +1,1 @@
+After you enable the keyboard layout for two or more languages in the Windows operating system, you can use the Language bar to switch between languages that use different keyboard layouts.
